@@ -1,2 +1,14 @@
+merge_queue:
+  max_parallel_checks: 3
 queue_rules:
   - name: default
+    batch_size: 2
+    batch_max_wait_time: 5 s
+    branch_protection_injection_mode: merge
+pull_request_rules:
+  - name: review
+    conditions:
+      - title ~= tweak
+    actions:
+      review:
+        type: APPROVE
