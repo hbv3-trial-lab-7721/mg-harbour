@@ -5,6 +5,7 @@ queue_rules:
     batch_size: 2
     batch_max_wait_time: 5 s
     branch_protection_injection_mode: merge
+    queue_branch_prefix: release/
 pull_request_rules:
   - name: review
     conditions:
